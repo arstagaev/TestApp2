@@ -1,0 +1,15 @@
+//
+// Release.xcconfig
+//
+// Public/open-source safe release wrapper.
+// Real release signing is loaded only from ignored local config.
+//
+
+PRODUCT_NAME = TestApp2
+
+BASE_BUNDLE_IDENTIFIER = com.example.testapp2
+BUNDLE_ID_SUFFIX =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.testapp2
+CODE_SIGN_ENTITLEMENTS = Entitlements/Release.entitlements
+
+#include? "Signing.release.xcconfig"

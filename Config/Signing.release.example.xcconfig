@@ -1,0 +1,20 @@
+//
+// Signing.release.example.xcconfig
+//
+// Lead only.
+// Copy to:
+// Config/Signing.release.xcconfig
+//
+// Do NOT commit Signing.release.xcconfig.
+//
+
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Distribution
+
+PRODUCT_BUNDLE_IDENTIFIER = com.company.testapp2
+
+DEVELOPMENT_TEAM = RELEASE_TEAM_ID
+PROVISIONING_PROFILE_SPECIFIER = RELEASE_PROFILE_NAME
+
+// Optional if release entitlements are private:
+// CODE_SIGN_ENTITLEMENTS = Entitlements/Release.entitlements

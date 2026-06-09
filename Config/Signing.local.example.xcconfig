@@ -1,0 +1,14 @@
+//
+// Signing.local.example.xcconfig
+//
+// Copy to:
+// Config/Signing.local.xcconfig
+//
+// Do NOT commit Signing.local.xcconfig.
+//
+
+DEVELOPMENT_TEAM = YOUR_PERSONAL_TEAM_ID
+BUNDLE_ID_SUFFIX = .dev.yourname
+
+// Optional only if a developer needs private capabilities:
+// CODE_SIGN_ENTITLEMENTS = Entitlements/Local.entitlements

@@ -1,0 +1,29 @@
+//
+// Debug.simulator.xcconfig
+//
+// Public/open-source safe.
+// For Simulator builds only.
+// No Apple Team ID.
+// No provisioning profile.
+// No signing assets.
+//
+
+PRODUCT_NAME = TestApp2 Dev
+
+BASE_BUNDLE_IDENTIFIER = com.example.testapp2
+BUNDLE_ID_SUFFIX = .sim
+PRODUCT_BUNDLE_IDENTIFIER = $(BASE_BUNDLE_IDENTIFIER)$(BUNDLE_ID_SUFFIX)
+
+CODE_SIGN_ENTITLEMENTS = Entitlements/Debug.entitlements
+
+CODE_SIGNING_ALLOWED[sdk=iphonesimulator*] = NO
+CODE_SIGNING_REQUIRED[sdk=iphonesimulator*] = NO
+CODE_SIGN_IDENTITY[sdk=iphonesimulator*] =
+DEVELOPMENT_TEAM[sdk=iphonesimulator*] =
+
+CODE_SIGNING_ALLOWED[sdk=xrsimulator*] = NO
+CODE_SIGNING_REQUIRED[sdk=xrsimulator*] = NO
+CODE_SIGN_IDENTITY[sdk=xrsimulator*] =
+DEVELOPMENT_TEAM[sdk=xrsimulator*] =
+
+DEVELOPMENT_TEAM =

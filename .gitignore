@@ -1,0 +1,42 @@
+# Generated Xcode project
+*.xcodeproj
+*.xcworkspace
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Build/test output
+DerivedData/
+build/
+*.ipa
+*.xcarchive
+*.xcresult
+
+# Local signing/config
+Config/*.local.xcconfig
+Config/Signing.local.xcconfig
+Config/Signing.release.xcconfig
+Entitlements/Local.entitlements
+Entitlements/Release.entitlements
+
+# Apple signing assets
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.key
+*.pem
+*.keychain
+*.keychain-db
+
+# Local secrets
+.env
+.env.*
+*.env
+*.local
+*.secret
+*.secrets
+
+# macOS
+.DS_Store
